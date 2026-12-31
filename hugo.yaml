@@ -1,5 +1,5 @@
 baseURL: https://idif.net
-languageCode: en-us
+locale: en-us
 title: &title Idrils Blog
 theme: PaperMod
 
